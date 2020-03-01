@@ -8,3 +8,15 @@ Assumption: your file `family.ged` references media (photos etc) with a relative
 1. just open your tree and voilà, images.
 
 Should you run into problems with this, please refer to [issue #8](https://github.com/michelesalvador/FamilyGem/issues/8).
+
+## Create a new tree
+tbd
+
+## Add multi-marriages for one person
+tbd
+
+## Export a tree
+tbd
+
+## Create/Restore a backup
+tbd
