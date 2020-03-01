@@ -12,10 +12,10 @@ Should you run into problems with this, please refer to [issue #8](https://githu
 ## Create a new tree
 tbd
 
-## Add multi-marriages for one person
+## Export a tree
 tbd
 
-## Export a tree
+## Add multi-marriages for one person
 tbd
 
 ## Create/Restore a backup
