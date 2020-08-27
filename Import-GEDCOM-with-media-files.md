@@ -23,3 +23,15 @@ You can see this folder listed under `Trees › ⋮ › Info › Media folders`.
 
 The paths in your media records are not modified by Family Gem during the import.<br>
 Family Gem always searches each media file with its absolute path. But if not found, the important part _Homer Simpson.jpg_ is taken and searched in all the `Media folders`.
+
+## Relative paths
+Your _tree.ged_ references media files with relative paths, like this:
+```
+FILE photos/Homer Simpson.jpg
+```
+You can import it to Family Gem including the media as follows:
+1. Put _tree.ged_ in some folder of Android (e.g. _Documents/tree.ged_). 
+2. From Family Gem, import it.
+3. Upload the directory containing images exactly where _tree.ged_ was imported from, so in our example, _Documents/photos/*.jpg_.<br>
+Yes, you can do it after the import, too. 
+4. Just open your tree and voilà, images. 
