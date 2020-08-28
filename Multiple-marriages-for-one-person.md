@@ -5,7 +5,7 @@ There are 2 ways to add a marriage to one person:
 1. `☰ › Diagram ›` long press on Abraham Simpson `› Link new person / Link existing person › Spouse`
 2. Abraham’s `Profile › Relatives › ➕ › Link new person / Link existing person › Spouse`
 
-Activating the advanced tools, you can also choose in which family add the new spouse: into an existing family or in a new one. Probably you want to create a new family.
+[Activating the advanced tools](/michelesalvador/FamilyGem/wiki/Advanced-tools), you can also choose in which family add the new spouse: into an existing family or in a new one. Probably you want to create a new family.
 
 Actually multiple marriages mean multiple families, one family for every marriage.<br>
 So Abraham will be present as husband in each of these families.<br>
