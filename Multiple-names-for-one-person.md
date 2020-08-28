@@ -2,8 +2,10 @@
 You want a name with a nickname between quotation marks, such as
 > Herbert “Herb” Powell
 
-To obtain this result, you can add a nickname to a name.<br>
-Go to the person’s `Profile › Facts › Name › ➕ › Nickname`.<br>
+To obtain this result, you can add a nickname to the name of a person:
+```
+Profile › Facts › Name › ➕ › Nickname
+```
 The nickname will be automatically displayed between the name and the surname across Family Gem.
 
 ## Birth, married & maiden names, AKA, pseudonyms...
@@ -12,9 +14,9 @@ _Abraham “Abe” Simpson_ is better known as _Grampa Simpson_...<br>
 How to manage two or more different names for one person?<br>
 In this cases a standard solution is to add multiple names to the same person.
 
-To add a new name:
+To add a new name to a person:
 ```
-Person’s profile › Facts › ➕ › Name
+Profile › Facts › ➕ › Name
 ```
 When a person has more than one name in `Profile › Facts`, you can reorder them by long press on the `Name › Move up / Move down`.<br>
 The first name of the list will be displayed across Family Gem.
