@@ -16,8 +16,8 @@ To import your GEDCOM with absolute Windows/Mac/Linux paths, follow these steps:
 1. Take the _tree.ged_ file as is (no need to change any path).
 2. Upload it to the folder you prefer in the Android device. 
 3. Upload to the same folder _Homer Simpson.jpg_ and all other media files. 
-4. In Family Gem go to `Trees › + › Import a GEDCOM file` and find your copy of _tree.ged_.
-5. That's it, Family Gem will look for _Homer Simpson.jpg_ in that Android folder.
+4. In Family Gem go to `Trees › ➕ › Import a GEDCOM file` and find your copy of _tree.ged_.
+5. That's it, Family Gem will look for _Homer Simpson.jpg_ and all the other files in that Android folder.
 
 You can see this folder listed under `Trees › ⋮ › Info › Media folders`.
 
@@ -30,8 +30,9 @@ Your _tree.ged_ references media files with relative paths, like this:
 FILE photos/Homer Simpson.jpg
 ```
 You can import it to Family Gem including the media as follows:
-1. Put _tree.ged_ in some folder of Android (e.g. _Documents/tree.ged_). 
+1. Put _tree.ged_ in some folder of Android, e.g. _Documents/tree.ged_. 
 2. From Family Gem, import it.
-3. Upload the directory containing images exactly where _tree.ged_ was imported from, so in our example, _Documents/photos/*.jpg_.<br>
+3. Upload the _photos_ directory with all the images exactly where _tree.ged_ was imported from.<br>
+In our example will be _Documents/photos/Homer Simpson.jpg_.<br>
 Yes, you can do it after the import, too. 
 4. Just open your tree and voilà, images. 
