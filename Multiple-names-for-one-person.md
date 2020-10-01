@@ -9,8 +9,6 @@ To obtain this result, you can add a nickname to the name of the person:
 Across Family Gem the nickname will be automatically displayed in quotation marks between the name and the surname.
 
 ## Birth, married & maiden names, AKA, pseudonyms...
-<img src="https://www.familygem.app/img/Marge-Simpson-profile.jpg" alt="Marge Simpson profile" align="right">
-
 _Marge Simpson_ is the actual name, but _Marjorie Jacqueline Bouvier_ was her name at birth.<br>
 _Abraham “Abe” Simpson_ is better known as _Grampa Simpson_...<br>
 How to manage two or more different names for one person?<br>
@@ -30,3 +28,5 @@ You can also add a type to a name:
 
 Predefined name types are _aka_, _birth_, _immigrant_, _maiden_ and _married_.<br>
 But you can enter a type of your choice, for example _self attributed_.
+
+![Marge Simpson profile](https://www.familygem.app/img/Marge-Simpson-profile.jpg)
