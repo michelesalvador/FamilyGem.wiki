@@ -13,8 +13,15 @@ In the menu tap `Share`.
 
    Finally tap on `SHARE`. After a while a list of app will appear.
 
-4. Choose your favorite messaging app (WathsApp, E-mail, SMS...) to send the link of the shared tree to uncle Bill.
+4. Choose your favorite messaging app (WhatsApp, E-mail, SMS...) to send the link of the shared tree to uncle Bill.
 
 Sharing completed!
 
 (Uncle Bill will follow these same 4 steps to share the tree back with you)
+
+_Warning: if you choose to share your tree, all of this data will be uploaded to Family Gem site:_
+  * The tree and related media files, collected in a ZIP file
+  * The title of the tree
+  * The name of the submitter
+
+_Please be sure you're okay with this before sharing your tree._
