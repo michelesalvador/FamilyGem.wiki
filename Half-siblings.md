@@ -7,7 +7,7 @@ To represent this kind of relation, in Family Gem you have to end with two famil
 <img src="https://user-images.githubusercontent.com/7121173/129100488-386df4fd-40c3-432b-9a5c-c4e3c34f2307.png" width="49%">
 <img src="https://user-images.githubusercontent.com/7121173/129100408-31f693d0-2e9a-403e-a6cd-3df1100bc478.png" width="49%">
 
-One method to obtain that is to [activate the advanced tools](/michelesalvador/FamilyGem/wiki/Advanced-tools), then in the diagram long press on a person › `Link new person` / `Link existing person`, paying attention to the "into" option that let you choose in which new or existing family add the relative.
+One method to obtain that is to [activate the advanced tools](/michelesalvador/FamilyGem/wiki/Advanced-tools), then `Diagram` › long press on a person › `Link new person` / `Link existing person`, paying attention to the "into" option that let you choose in which new or existing family add the relative.
 
 Another method is to create the two families with `☰` › `Families` › `➕`.<br>
 Then inside each family add the members with `➕` › `Link new person` / `Link existing person` › `Spouse` / `Child`.
