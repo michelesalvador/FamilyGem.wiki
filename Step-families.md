@@ -1,8 +1,8 @@
-Homer Simpson has a step sister in England named Abbey, born from a brief relationship between his father Grampa Simpson and a certain Edwina.
+Homer Simpson has a half-sister in England named Abbey, born from a relationship between his father Grampa Simpson and a certain Edwina.
 
-<img src="https://user-images.githubusercontent.com/7121173/129097929-ee13bce9-09cc-48c1-b444-c394a44d8481.png" width="600">
+<img src="https://user-images.githubusercontent.com/7121173/129097929-ee13bce9-09cc-48c1-b444-c394a44d8481.png" width="500">
 
-To represent this kind of step relation, in Family Gem you have to end with two families, both with Grampa Simpson as father.
+To represent this kind of relation, in Family Gem you have to end with two families, both with Grampa Simpson as father.
 
 <img src="https://user-images.githubusercontent.com/7121173/129100488-386df4fd-40c3-432b-9a5c-c4e3c34f2307.png" width="49%">
 <img src="https://user-images.githubusercontent.com/7121173/129100408-31f693d0-2e9a-403e-a6cd-3df1100bc478.png" width="49%">
@@ -11,3 +11,8 @@ One method to obtain that is to [activate the advanced tools](/michelesalvador/F
 
 Another method is to create the two families with `☰` › `Families` › `➕`.<br>
 Then inside each family add the members with `➕` › `Link new person` / `Link existing person` › `Spouse` / `Child`.
+
+## The stepparent is missing
+Maybe we only want to add the Homer's half-siter Abbey in the tree, but not her mother Edwina.
+
+Well, it's simple: leave the first family only with Grampa Simpson as parent and Abbey as child, without Edwina.
