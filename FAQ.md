@@ -9,7 +9,11 @@ Probably you are using Family Gem 0.7.16 on Android 10.
 Sorry, it's a bug that will be fixed on the next release.  
 Meantime you can adopt [some workaround](/michelesalvador/FamilyGem/issues/29#issuecomment-766345214).
 
-## Why are there texts not translated in my local language?
+## Why are some texts not translated in my local language?
 Probably you mean the names of facts and events in the person profile and in the family page.  
 It's because Family Gem is based on a library made by FamilySearch. In this library these texts are hard-coded in English and at the moment no translation system is provided.  
 I opened an [issue about this problem](/FamilySearch/gedcom5-java/issues/20). We are looking for a solution.
+
+## The marriage seems the only possible relationship. Can I choose other types of relationship?
+At the moment no. But I'm working on it.  
+See the [More than marriage issue](/michelesalvador/FamilyGem/issues/37).
