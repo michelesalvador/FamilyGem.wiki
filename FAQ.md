@@ -1,7 +1,8 @@
 ## There is a lot of people on my tree, but I can't make them appear all in a diagram. Is it possible to display them all together?
 Short answer: no, often you can't display all the persons in a single diagram.
 
-In Family Gem the diagram is always centered on a single person (the orange one). This person can have ancestors, descendants, siblings, spouses, uncles and aunts, and from version 0.8 also nephews and cousins. But would be impossible to display other relatives, because the connecting lines would start to cross each other, making the diagram unreadable.  
+In Family Gem the diagram is always centered on a single person (the orange one). This person can have ancestors, descendants, siblings, spouses, uncles, and from version 0.8 will have also nephews and cousins. These branches could be expanded indefinitely (at the moment the limit is 100 generations).  
+But would be impossible to display other relatives, e.g. second cousins, because the connecting lines would start to cross each other, making the diagram unreadable.  
 If you have realistic ideas on how to put everyone on a single diagram please contact me.
 
 ## Photos don't appear, there are only gray placeholders!
@@ -16,4 +17,4 @@ I opened an [issue about this problem](/FamilySearch/gedcom5-java/issues/20). We
 
 ## The marriage seems the only possible relationship. Can I choose other types of relationship?
 At the moment no. But I'm working on it.  
-See the [More than marriage issue](/michelesalvador/FamilyGem/issues/37).
+See the [issue about relationship types](/michelesalvador/FamilyGem/issues/37).
