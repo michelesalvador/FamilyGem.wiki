@@ -1,6 +1,6 @@
 Homer Simpson has a half sister in England named Abbey, born from a relationship between his father Grampa Simpson and a certain Edwina.
 
-<img src="https://user-images.githubusercontent.com/7121173/129097929-ee13bce9-09cc-48c1-b444-c394a44d8481.png" width="500">
+<img src="https://user-images.githubusercontent.com/7121173/170829251-3ca58ef7-3ef4-4b2c-a6cd-d9f1aa9f6a1b.png" width="500" alt="Half siblings">  
 
 To represent this situation in Family Gem you have to end with two families, both with Grampa Simpson as father.
 
