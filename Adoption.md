@@ -11,11 +11,11 @@ If both biological and adoptive parents are known, the final result is to have t
 
 To obtain that, starting from Herbert, the simplest way is to link 4 parents repeating 4 times:
 
-`Diagram` › long press on Herbert › `Link new Person` / `Link existing Person` › `Parent` › add a parent
+**Diagram** 🡒 long press on Herbert 🡒 **Link new Person** / **Link existing Person** 🡒 **Parent** 🡒 add a parent
 
 The first and second parent will end automatically in one family, the third and fourth in another.
 
 ## Adoption event
 To add the adoption event into the Herbert's profile:
 
-`Profile` › `Facts` › `➕` › `Event` › `Other` › `Adoption`
+**Profile** 🡒 **Facts** 🡒 <img src="https://familygem.app/img/fab.svg" align="top"> 🡒 **Event** 🡒 **Other** 🡒 **Adoption**
