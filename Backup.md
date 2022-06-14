@@ -1,13 +1,14 @@
-## Automatic Google Drive backup
-An automatic backup system is provided by Android 6 and above. It lets you store up to 25 MB per app in your Google Drive.
+## Automatic Google backup
+An automatic backup system is provided by Android 6 and above. It lets you store up to 25 MB per app in your Google Drive / Google One.
 
-You can verify that this service is active on Android **Settings** 🡒 **System** 🡒 **Backup**. Make sure that **Back up to Google Drive** is switched on.  
+You can verify that this service is active on Android **Settings** 🡒 **System** or **Google** 🡒 **Backup**.  
+Make sure that **Back up to Google Drive** or **Backup by Google One** is switched on.  
 This backup is made automatically only on certain conditions, but you can always tap **Back up now**.  
 An automatic backup includes all the media that are stored on the "external storage" of Family Gem, that is _/Android/data/app.familygem/files_.
 
-You can see a list of apps that have been backed up in the **Drive** app under **☰** 🡒 **Settings** 🡒 **Backups**, tapping your device's backup 🡒 **App data**. Here among others you should find Family Gem.
+You can see a list of apps that have been backed up in the **Drive** app under **☰** 🡒 **Backups** 🡒 your device's backup 🡒 **App data**. Here among others you should find Family Gem.
 
-With this automatic Google Drive backup, when you uninstall and reinstall Family Gem <u>on the same device</u>, you will immediately find the backed-up trees, including the media files.
+With this automatic Google backup, when you uninstall and reinstall Family Gem <u>on the same device</u>, you will immediately find the backed-up trees, including the media files.
 
 ## ZIP file backup
 Family Gem allows you to export and re-import a tree in a single ZIP file that includes:
