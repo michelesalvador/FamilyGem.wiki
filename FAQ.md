@@ -10,13 +10,20 @@ Let's stay calm. This is perfectly possible with Family Gem.
 You can find help about that on [Multiple partners for one person](/michelesalvador/FamilyGem/wiki/Multiple-parners-for-one-person) and [Half siblings](/michelesalvador/FamilyGem/wiki/Half-siblings).
 
 ## Why are some texts not translated in my local language?
-Probably you mean the names of facts and events in the person profile and in the family page.  
-It's because Family Gem is based on a library made by FamilySearch. Inside this library these texts are hard-coded in English and at the moment no translation system is provided.  
-I opened an [issue about this problem](/FamilySearch/gedcom5-java/issues/20). We are looking for a solution.
+Probably you mean the names of "Other" facts and events in the person profile and in the family page.  
+It's because Family Gem is based on [a library made by FamilySearch](/FamilySearch/gedcom5-java). These texts come from this library, and they are still not all translated.  
+A simple translation system will be introduced for those who want to contribute.
 
 ## Could be possible to switch language inside the app?
 At the moment no, there is no language choosing ability inside Family Gem.  
 But a language picker it's planned to be added on a future release.
+
+## Accented characters of an imported GEDCOM become gibberish
+Probably your GEDCOM file is missing one line that indicates its encoding, that probably is UTF-8.  
+One workaround is to open the GEDCOM file with a text editor and just below the first line `0 HEAD` add this line:
+```
+1 CHAR UTF-8
+```
 
 ## Photos don't appear, there are only gray placeholders!
 Probably you are using Family Gem 0.7.16 on Android 10.  
