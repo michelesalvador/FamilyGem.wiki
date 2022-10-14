@@ -4,7 +4,7 @@ Maybe for a person you want a name with a nickname between quotation marks, such
 
 To obtain this result, you can add a nickname to the name of the person:
 
-`Profile` › `Facts` › `Name` › `➕` › `Nickname`
+**Profile** → **Facts** → **Name** → <img src="https://familygem.app/img/fab.svg" align="top"> → **Nickname**
 
 Across Family Gem the nickname will be automatically displayed in quotation marks between the name and the surname.
 
@@ -16,17 +16,17 @@ In these cases a standard solution is to add multiple names to the same person.
 
 To add a new name to a person:
 
-`Profile` › `Facts` › `➕` › `Name`
+**Profile** → **Facts** → <img src="https://familygem.app/img/fab.svg" align="top"> → **Name**
 
-When a person has more than one name in `Profile` › `Facts`, you can reorder them by long press on the name › `Move up` / `Move down`.<br>
+When a person has more than one name in **Profile** → **Facts**, you can reorder them by long press on the name → **Move up** / **Move down**.  
 The first name of the list will be displayed across Family Gem.
 
 ### Name type
 You can also add a type to a name:
 
-`Profile` › `Facts` › `Name` › `➕` › `Type`
+**Profile** → **Facts** → **Name** → <img src="https://familygem.app/img/fab.svg" align="top"> → **Type**
 
-Predefined name types are _aka_, _birth_, _immigrant_, _maiden_ and _married_.<br>
+Predefined name types are _aka_, _birth_, _immigrant_, _maiden_ and _married_.  
 But you can enter a type of your choice, for example _self attributed_.
 
-![Marge Simpson profile](https://www.familygem.app/img/Marge-Simpson-profile.jpg)
+![Marge Simpson profile](https://familygem.app/img/Marge-Simpson-profile.jpg)
