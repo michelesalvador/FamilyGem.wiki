@@ -1,3 +1,21 @@
+## Why on Android 13 I can't import a GEDCOM file or add any new media?
+This is a bug of Family Gem 0.9.1 freshly installed (not upgraded) on Android 13.  
+This bug will be fixed on the next release (version 0.9.2).
+### Workaround
+Downgrade Family Gem to version 0.9:
+1. Export a ZIP backup of your tree, if any.  
+[More about exporting a ZIP backup](https://github.com/michelesalvador/FamilyGem/wiki/Backup#zip-file-backup).
+2. Uninstall Family Gem.  
+Obviously this will delete all existing trees.
+3. [Download Family_Gem_0.9.apk](https://www.familygem.app/apk/Family_Gem_0.9.apk) and install it.
+
+Now you have a working version and you can:
+* Recover the ZIP backup, if existing.
+* Import a GEDCOM file.
+* Add new media.
+
+After giving permissions to access photos, videos, music and audio, you can also upgrade Family Gem to version 0.9.1.
+
 ## There is a lot of people on my tree, but I can't make them appear all in a diagram. Is it possible to display them all together?
 Short answer: no, often you can't display all the persons in a single diagram.
 
