@@ -9,7 +9,7 @@ When activated, advanced tools will appear:
 * In **Profile** → **Name** a single **Value** instead of separated **Given name** / **Surname** fields.
 * All date types in the date editor, plus **B.C.** and **Double** options.
 * Visible and editable IDs of the records.
+* Breadcrumbs above all detail pages, e.g. `INDI` `NAME` `NOTE` `SOUR`.
 * Editable file name of media records.
-* Breadcrumbs (e.g. `INDI` `NAME` `NOTE` `SOUR`) above all detail pages.
 * Change date of every record.
 * And more.
