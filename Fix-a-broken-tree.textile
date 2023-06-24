@@ -1,14 +1,14 @@
-Family Gem opens without problems (you see the **Trees** main page), but tapping a tree the app crashes.  
+**Warning: This guidance is wrong. We are looking for a working solution.**
 
-To open the broken tree:
+<s>Family Gem opens without problems (you see the **Trees** main page), but tapping a tree the app crashes.  
 
-1. Make sure you have the latest release of Family Gem:  
+<s>To open the broken tree:
+
+# <s>Make sure you have the latest release of Family Gem:  
 **Trees** → ⚙️ **Settings** → **About** → **Version 1.0**  
 Otherwise update Family Gem.
-
-2. Check for errors inside the tree:  
+# <s>Check for errors inside the tree:  
 **Trees** → **⋮** menu → **Find errors** → **Correct**
-
-3. If this does not help, please send a copy of the broken tree to the app developer:  
+# <s>If this does not help, please send a copy of the broken tree to the app developer:  
 **Trees** → **⋮** menu → **Save ZIP backup**  
 This generates an exact copy of the tree, that you can send by email to <a href="mailto:michelesalvador@iol.it?subject=Family Gem broken tree&body=I send you the ZIP backup of the tree that does not open.">michelesalvador@iol.it</a>
