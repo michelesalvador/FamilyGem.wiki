@@ -2,11 +2,15 @@ Family Gem opens without problems (you see the **Trees** main page), but tapping
 
 To open the broken tree:
 
-# Make sure you have the latest release of Family Gem:
-**Trees** → ⚙️ **Settings** → **About** → **Version 1.0.0.4** or higher
+* Make sure you have the latest release of Family Gem:
+**Trees** → ⚙️ **Settings** → **About** → **Version 1.0.0.6** or higher
 Otherwise update Family Gem "downloading the latest APK":https://www.familygem.app/apk/.
-# Check for errors inside the tree:
+* Check for errors inside the tree:
 **Trees** → **⋮** menu → **Find errors** → **Correct**
-# If this doesn't help, please send a copy of the broken tree to the app developer:
-**Trees** → **⋮** menu → **Save ZIP backup**
-This generates an exact copy of the tree, that you can send by email to <a href="mailto:michelesalvador@iol.it?subject=Family Gem broken tree&body=I send you the ZIP backup of the tree that does not open.">michelesalvador@iol.it</a>.
+
+If this doesn't help, you can save a backup of the broken tree:
+* **Trees** → ⚙️ **Settings** → **Show advanced tools**
+* **Trees** → **⋮** menu → **Save ZIP backup**
+This generates an exact copy of the tree inside a ZIP file, media files included.
+
+If you want, please send this ZIP backup (or maybe only the _tree.json_ inside it) by email to the app developer: <a href="mailto:michelesalvador@iol.it?subject=Family Gem broken tree&body=I send you the ZIP backup of the tree that does not open.">michelesalvador@iol.it</a>.
