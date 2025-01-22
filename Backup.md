@@ -1,3 +1,10 @@
+## Local backup
+From Family Gem 1.1 you can choose a folder on your device to automatically generate ZIP backup of the trees.  
+We suggest to create a specific _Backup_ folder for this purpose.
+
+Local backup of a tree is automaticlly done each time the tree is saved.  
+Only the last three ZIP backups of a tree are retained. The older ones are automatically deleted.
+
 ## Automatic Google backup
 An automatic backup system is provided by Android 6 and above. It lets you store up to 25 MB per app in your Google Drive / Google One.
 
