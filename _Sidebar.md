@@ -1,1 +1,0 @@
-8.jpg e o seu pai é o que eu estava pensando e ele 
