@@ -15,6 +15,8 @@ An automatic backup includes all the media that are stored on the "external stor
 
 You can see a list of apps that have been backed up in the **Drive** app under **☰** → **Backups** → your device's backup → **App data**. Here among others you should find Family Gem.
 
+**Warning**: on recent versions of the Drive app, **Backups** option may have been removed. The Backup system is now moved entirely to [Google One](https://one.google.com).
+
 With this automatic Google backup, when you uninstall and reinstall Family Gem <u>on the same device</u>, you will immediately find the backed-up trees, including the media files.
 
 ## ZIP file backup
