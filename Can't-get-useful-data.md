@@ -19,15 +19,4 @@ This means that the file is saved automatically immediately after each single mo
 This increase the probability that a crash occurs exactly during a saving.
 
 ## Recover the tree
-You could recover your broken tree in these cases:
-* **[Local backup](/michelesalvador/FamilyGem/wiki/Backup#local-backup) was activated** before the crash.  
-Then you can go to **Trees** → ⚙️ **Settings** → **Local backup** → **Recover** → your tree's last backup → **Recover**.
-* A **ZIP backup of your tree has been exported** before the crash.  
-Then you can re-import it with **Trees** → <img src="https://familygem.app/img/fab.svg" align="top"> → **Recover a ZIP backup**.
-* **Your tree has been shared** not before a month ago.  
-A shared tree is kept on the online server for one month, then it's automatically deleted.  
-You can find it following a link similar to https://www.familygem.app/share.php?tree=20251231120000.
-* **Your tree was exported as a GEDCOM file** before the crash.  
-Then you can re-import it with **Trees** → <img src="https://familygem.app/img/fab.svg" align="top"> → **Import a GEDCOM file**.
-* Last chance is to take advantage of the [automatic Google backup](/michelesalvador/FamilyGem/wiki/Backup#automatic-google-backup).  
-Simply uninstall Family Gem and reinstall it from the Play Store or from an APK.
+See the main article [Recover a lost tree](/michelesalvador/FamilyGem/wiki/Recover-a-lost-tree).
